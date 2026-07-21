@@ -1,0 +1,27 @@
+.footer{
+    text-align:center;
+    padding:40px;
+    border-top:1px solid #333;
+}
+
+.footer h2{
+    font-size:35px;
+}
+
+.footer p{
+    margin-top:15px;
+    color:#bfbfbf;
+}
+.footer-logo{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#ffffff;
+    font-family:'Georgia', serif;
+}
+
+.footer-logo span{
+    color:#8A5CFF;
+    font-style:italic;
+    font-weight:500;
+}

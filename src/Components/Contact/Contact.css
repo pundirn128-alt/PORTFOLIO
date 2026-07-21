@@ -1,0 +1,54 @@
+.contact{
+    padding:100px;
+}
+
+.contact h1{
+    text-align:center;
+    font-size:60px;
+    margin-bottom:60px;
+}
+
+.contact-container{
+    display:flex;
+    gap:80px;
+}
+
+.contact-left{
+    flex:1;
+}
+
+.contact-left h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact-left p{
+    margin:15px 0;
+    color:#d0d0d0;
+}
+
+.contact-right{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-right input,
+.contact-right textarea{
+    padding:18px;
+    border:none;
+    border-radius:10px;
+    background:#262626;
+    color:white;
+}
+
+.contact-right button{
+    width:180px;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(90deg,#a855f7,#ff7b00);
+    color:white;
+    cursor:pointer;
+}
