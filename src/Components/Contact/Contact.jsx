@@ -20,7 +20,7 @@ const Contact = () => {
 
           <p>📧 nishita.pundir.cs.2023@mitmeerut.ac.in</p>
 
-          <p>📞 +91 7455889281</p>
+          <p>📞 +91 XXXXXXXXXX</p>
 
           <p>📍 Uttar Pradesh, India</p>
         </div>

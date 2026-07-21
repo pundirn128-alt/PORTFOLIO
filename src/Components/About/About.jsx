@@ -17,7 +17,7 @@ const About = () => {
 
           <div className="about-para">
             <p><h4>
-              I am a passionate Frontend Web Developer with experience in
+              I am a passionate Frontend Web Developer  in
               building responsive and user-friendly websites using modern web
               technologies.</h4>
             </p>
